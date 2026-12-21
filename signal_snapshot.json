@@ -73,7 +73,7 @@
     }
   },
   "korea": {
-    "timestamp": "2026-12-18T22:59:01",
+    "timestamp": "2026-12-22T01:56:50",
     "signals": {
       "005930.KS": "cover",
       "000660.KS": "hold_sell",
@@ -98,6 +98,7 @@
       "034730.KS": "neutral",
       "001040.KS": "hold_sell",
       "003550.KS": "neutral",
+      "006260.KS": "neutral",
       "105560.KS": "short",
       "055550.KS": "short",
       "086790.KS": "short",
