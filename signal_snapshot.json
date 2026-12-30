@@ -1,8 +1,7 @@
 {
   "global": {
-    "timestamp": "2026-12-29T12:58:15",
+    "timestamp": "2026-12-30T11:09:25",
     "signals": {
-      "^SOX": "hold_sell",
       "INTC": "hold_sell",
       "AMD": "short",
       "ARM": "neutral",
